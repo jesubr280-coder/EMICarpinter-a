@@ -1,0 +1,310 @@
+body {
+  background-color: #968c00;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.logo {
+  width: 50px; /* Ajusta el ancho del logo */
+  height: auto; /* Mantiene la proporción original */
+  display: block; /* Hace que el logo se comporte como un bloque */
+  float: left; 
+}
+
+nav {
+    background-color: #0b063b;
+    overflow: hidden; /* Para evitar problemas con float */
+    top: 0;
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /*  Alinea los elementos horizontalmente */
+    justify-content:left; /* Distribuye los elementos uniformemente */
+}
+
+nav li {
+    float: left; /*  Opcional, si quieres alinear los elementos a la izquierda */
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #0004ff9f;
+    color: rgb(243, 243, 243);
+}
+
+.content {
+    margin-top: 60px; /*  Espacio para la barra fija */
+    padding: 20px;
+}
+
+
+.imagen-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.imagen-contenedor img {
+  /* Hacemos que la imagen ocupe todo el espacio del contenedor */
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: blur(3px); 
+}
+
+.imagen-contenedor .boton-centrado {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-60%, -200%);
+  /* Opcional: Estilos adicionales para el botón */
+  padding: 10px 20px;
+  background-color: rgba(255, 238, 0, 0.658);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  z-index: 2; 
+}
+.boton-centrado{
+    background-color: #ffffff; /* Un azul vibrante */
+  color: white; /* Letras blancas para contraste */
+  padding: 12px 24px; /* Espacio interno */
+  border: none; /* Quitamos el borde por defecto del botón */
+  border-radius: 5px; /* Bordes ligeramente redondeados */
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer; /* Cambiamos el cursor a una mano */
+  
+  
+}
+
+.boton-centrado:hover {
+  background-color: #968c00; /* El fondo se vuelve azul */
+  color: white; /* El texto se vuelve blanco */
+}
+
+.collage-grid {
+  display: grid;
+  /* Definimos la cuadrícula: 3 columnas de igual tamaño */
+  grid-template-columns: repeat(3, 1fr);
+  /* Definimos las filas: 200px, 300px, 150px... puedes ajustarlo */
+  grid-template-rows: 200px 300px 150px; 
+  gap: 10px; /* Espacio entre las imágenes */
+  width: 90%;
+  max-width: 1200px; /* Tamaño máximo del collage */
+  margin: 20px auto; /* Centra el collage en la página */
+}
+
+/* Estilos de los ítems individuales */
+.collage-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.collage-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Recorta la imagen para que cubra la celda */
+  transition: transform 0.3s ease;
+}
+
+.collage-item:hover img {
+  transform: scale(1.1); /* Efecto de zoom al pasar el mouse */
+}
+
+/* Posicionamiento específico de cada imagen en la cuadrícula */
+.item-1 {
+  grid-column: 1 / span 1; /* Ocupa 2 columnas */
+  grid-row: 1 / span 2;
+}
+
+.item-3{
+  grid-column: 1 / span 1; /* Ocupa 2 columnas */
+  grid-row: 1 / span 2;
+}
+
+.item-4{
+    grid-column: 2 / span 1; /* Ocupa 2 columnas */
+  grid-row: 1 / span 2;
+}
+.item-5 {
+  grid-column: 3 / span 1; /* Ocupa 2 columnas */
+  grid-row: 1 / span 2;
+}
+.item-2 {
+  grid-column: 4 / span 1; /* Ocupa 2 columnas */
+  grid-row: 2 / span 2;
+}
+ .item-8 {
+  grid-column: 2 / span 2;
+  grid-row: 3 / span 1;
+}
+
+
+.caja-de-texto {
+  /* Fondo y bordes */
+  background-color: #968c00; /* Un gris claro para el fondo */
+  border: 1px solid #0b063b; /* Un borde sutil */
+  border-radius: 8px; /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Una sombra ligera para dar profundidad */
+
+  /* Espacio interno */
+  padding: 20px; /* Espacio entre el borde y el contenido de la caja */
+
+  /* Ancho y alineación */
+  width: 90%; /* Ancho de la caja */
+  max-width: 1000px; /* Evita que la caja sea demasiado ancha en pantallas grandes */
+  margin: 20px auto; /* Centra la caja horizontalmente */
+
+  /* Tipografía del contenido */
+  font-family: Arial, sans-serif; /* Fuente del texto */
+  line-height: 1.6; /* Espacio entre líneas para mejor lectura */
+}
+
+/* Estilos para el texto dentro de la caja */
+.caja-de-texto h2 {
+  color: #ffffff;
+  margin-top: 0; /* Elimina el margen superior por defecto */
+}
+
+.caja-de-texto p {
+  color: #ffffff;
+}
+
+h1{
+  color: #ffffff;
+  text-align: center;
+}
+
+footer {
+    background-color: #0b063b;
+    color: #ffffff;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-columna {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+.footer-columna h3 {
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-columna ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-columna a {
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.5;
+    transition: color 0.3s ease;
+}
+
+.footer-columna a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #968c00;
+    margin-top: 20px;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+/* Tarjeta individual de producto */
+.producto {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: 1px solid #0b063b;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.1);
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+/* --- ESTO HACE QUE LAS IMÁGENES TENGAN EL MISMO TAMAÑO --- */
+.contenedor-imagen {
+    width: 100%; /* Opcional: para que ocupe todo el ancho del contenedor padre */
+    height: 400px; /* **Altura fija para todas las imágenes** */
+    overflow: hidden;
+}
+
+.contenedor-imagen img {
+    width: 100%;
+    height: 120%;
+    object-fit: cover; /* Ajusta la imagen para cubrir el área sin distorsionarse */
+}
+
+/* --- FIN DEL CÓDIGO CLAVE PARA EL TAMAÑO DE IMAGEN --- */
+
+/* Estilos de información del producto */
+.info-producto {
+    padding: 15px;
+}
+
+h2 {
+    font-size: 1.2em;
+    font-weight: 500;
+    margin: 0 0 5px;
+    color: #fff;
+}
+
+.precio {
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #0b063b;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #0b063bab;
+}
